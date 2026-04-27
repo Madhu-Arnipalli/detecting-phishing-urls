@@ -1,0 +1,16 @@
+url,label
+http://example.com,0
+https://secure.example.com/login,1
+http://bank-login.example.com/verify,1
+https://example.com/account,0
+http://192.168.0.1/login,1
+https://mybank.example.com/update,1
+https://github.com/username/repo,0
+http://verify.example.net/?id=123,1
+https://secure-login.example.org,1
+http://example.org/products?item=3,0
+https://account.example.com/settings,0
+http://www.example-bank.com/login,1
+https://support.example.com/secure,0
+http://update.example.com/credentials,1
+https://example.com/blog/post,0
